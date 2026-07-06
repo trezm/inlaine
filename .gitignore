@@ -1,0 +1,7 @@
+# Byte-compiled Emacs Lisp
+*.elc
+
+# Emacs backup / autosave / lock files
+*~
+\#*\#
+.\#*
